@@ -4,13 +4,17 @@
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/leopad12121/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/leopad12121/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
 
-Grandma's Funniest One-Liner: a small deterministic Python program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`. Picked from drafted candidates (see `CANDIDATES.md`) and revised once before building.
+Grandma's funniest one-liner: a single text message, 103 of the
+allowed 120 characters. Six candidates were drafted in grandma's
+voice — soup warnings, cooling casseroles, proud fridges — and the
+emoji accident won for its escalating family consequence.
 
-## Run it
+`main.py` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` and
+checks the file by reading it back.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
-ls ./out
+cat ./out/entry.txt
 ```
 
 ---
